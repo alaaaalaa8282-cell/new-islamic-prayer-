@@ -27,7 +27,7 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '18'
-          cache: 'npm'
+        
 
       # ─── 4. Android SDK ─────────────────────────────────────────────────────
       - name: Set up Android SDK
